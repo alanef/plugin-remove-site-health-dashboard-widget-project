@@ -12,7 +12,7 @@ This repository uses the standard Fullworks free-plugin tooling, documented in
 plugin-remove-site-health-dashboard-widget-project/                     # repository root: development tooling
 ├── .github/workflows/             # checks.yml on push/PR, release.yml on tag
 ├── tests/                         # PHPUnit suite, run inside wp-env
-├── .wp-env.json                   # dev :8760, tests :8761
+├── .wp-env.json                   # dev :8770, tests :8771
 ├── composer.json                  # dev dependencies and quality scripts
 ├── package.json                   # wp-env and test scripts
 ├── phpunit.xml.dist / run-tests.sh
@@ -21,7 +21,7 @@ plugin-remove-site-health-dashboard-widget-project/                     # reposi
 
 ```bash
 composer install && npm install        # dev tools
-npm run start                          # http://localhost:8760  (admin / password)
+npm run start                          # http://localhost:8770  (admin / password)
 composer run check                     # PHPCompatibility + security sniffs
 npm test                               # PHPUnit in the wp-env tests container
 composer run build                     # zipped/remove-site-heath-from-dashboard-free.zip

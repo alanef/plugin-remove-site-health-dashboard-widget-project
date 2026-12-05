@@ -15,7 +15,7 @@ hand-edit the managed files listed there.
 | Main file | `remove-site-heath-from-dashboard/remove-site-heath-from-dashboard.php` |
 | Default branch | `master` |
 | WordPress.org slug | `remove-site-heath-from-dashboard` |
-| wp-env ports | dev `8760`, tests `8761` |
+| wp-env ports | dev `8770`, tests `8771` |
 | Version locations | plugin header `Version:`, `readme.txt` `Stable tag:` |
 
 CI fails when the version locations disagree.
@@ -25,7 +25,7 @@ CI fails when the version locations disagree.
 ```bash
 composer install && npm install   # first time
 composer run check                # PHPCompatibility + WordPress security sniffs
-npm run start                     # wp-env (dev :8760, tests :8761, admin/password)
+npm run start                     # wp-env (dev :8770, tests :8771, admin/password)
 npm test                          # PHPUnit inside the wp-env tests container
 npm test -- --filter Foo          # pass PHPUnit args through
 composer run build                # zipped/remove-site-heath-from-dashboard-free.zip via wp dist-archive
